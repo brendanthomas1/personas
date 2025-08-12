@@ -63,3 +63,7 @@ group :test do
 end
 
 gem "faker", "~> 3.5"
+
+gem "pry", "~> 0.15.2"
+
+gem "devise", "~> 4.9"

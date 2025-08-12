@@ -11,3 +11,7 @@
 10.times do
   Movie.find_or_create_by(title: Faker::Movie.title)
 end
+
+User.create! email: 'buyer@aol.com', password: 'password', persona: :buyer
+User.create! email: 'seller@aol.com', password: 'password', persona: :seller
+User.create! email: 'admin@aol.com', password: 'password', persona: :admin

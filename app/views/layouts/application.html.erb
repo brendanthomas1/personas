@@ -23,6 +23,10 @@
   </head>
 
   <body>
+    <%= button_to "Sign out", destroy_user_session_path, method: :delete %>
+    <p>Signed in as: <%= current_user&.email %></p>
+    <p>Persona: <%= current_user&.persona %></p>
+
     <%= yield %>
   </body>
 </html>
